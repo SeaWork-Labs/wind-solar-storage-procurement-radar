@@ -1,0 +1,24 @@
+version: "3.1.1"
+display_name: 保标·风光储招采天眼
+display_name_en: Wind, Solar & Storage Procurement Radar
+short_description: 检索风电、光伏、储能及风光储一体化招采线索，区分设备、系统、服务和工程。
+description: 检索风电、光伏、储能及风光储一体化相关采购意向与招标公告，默认全国近30天第1页10条；保留原文来源，区分设备货品、系统集成、运维服务与工程项目，不将政策宣传、项目备案或投资计划直接当成采购商机。
+default_prompt: 使用 $wind-solar-storage-procurement-radar 查询风光储相关采购线索，默认全国近30天第1页10条，按风电、光伏、储能及工程/服务分类并保留来源。
+examples_zh:
+- 查全国近30天风光储招采线索，先看第1页，按风电、光伏、储能及一体化项目分类，保留公告原文链接。
+- 查内蒙古近30天风电设备和储能系统采购，区分设备采购、EPC工程与运维服务，金额和规格按采购文件提取。
+- 分析江苏近6个月分布式光伏、储能及光储充项目招标，说明检索词、实际样本页数，并排除只有政策或项目备案信息的记录。
+examples_en:
+- Find nationwide wind, solar, and storage procurement leads from the past 30 days,
+  starting with page one and preserving source links.
+- Find Inner Mongolia tenders for wind equipment and energy storage systems from the
+  past 30 days; distinguish equipment, EPC works, and O&M services.
+- Analyze distributed solar, storage, and solar-plus-storage-and-charging tenders
+  in Jiangsu over the past six months, disclose keywords and sampled pages, and exclude
+  policy-only or project-filing records.
+interface:
+  display_name: 保标·风光储招采天眼
+  short_description: 检索风电、光伏、储能及风光储一体化招采线索，区分设备、系统、服务和工程。
+  icon_small: ./assets/icon.png
+  icon_large: ./assets/icon.svg
+  default_prompt: 使用 $wind-solar-storage-procurement-radar 查询风光储相关采购线索，默认全国近30天第1页10条，按风电、光伏、储能及工程/服务分类并保留来源。
